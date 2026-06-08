@@ -1,0 +1,10 @@
+{
+    "cucumber.features": [
+        "src/test/resources/features"
+    ],
+    "cucumber.glue": [
+        "src/test/java/com/framework/stepdefinitions",
+        "src/test/hooks"
+    ],
+    "java.configuration.updateBuildConfiguration": "automatic"
+}

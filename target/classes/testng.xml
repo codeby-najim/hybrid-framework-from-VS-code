@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="HybridAutomationSuite" verbose="1">
+    <test name="UI Tests">
+        <classes>
+            <class name="com.framework.tests.LoginTests"/>
+            <class name="com.framework.tests.HomePageTests"/>
+            <class name="com.framework.tests.ProductTests"/>
+            <class name="com.framework.tests.CheckoutTests"/>
+        </classes>
+    </test>
+</suite>
